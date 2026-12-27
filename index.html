@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian — Local AI Studio, Autonomous Bots &amp; Live AI Usage Hub</title>
+  <meta name="description" content="Download Meridian for Windows (CUDA) and Apple Silicon macOS (Metal). Run local models with the Pi coding harness, autonomous Bots, Continuous Memory, Gemini & Antigravity AI Hub with live usage %, Grok Bot token-saver bridge, Mesh, and Google Sign-In." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <img src="./icon.png" alt="Meridian" class="nav-logo" />
+        <span class="nav-title">Meridian</span>
+        <span class="version-pill">v1.2.0</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#examples">Live Examples</a>
+        <a href="#features">Features</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#quickstart">Quick Start</a>
+      </nav>
+      <div class="nav-cta">
+        <a id="navDownloadBtn" href="#downloads" class="pill-btn primary">Download v1.2.0</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="eyebrow-pill">
+          <span class="status-dot online"></span>
+          <span>Meridian v1.2.0 · Windows CUDA &amp; Apple Silicon Metal</span>
+        </div>
+        <h1 class="hero-title">
+          Your local AI studio.<br />
+          <span class="hero-gradient">Every model, bot &amp; device in one place.</span>
+        </h1>
+        <p class="hero-sub">
+          Run local GGUF models on your GPU with the Pi coding harness, automate work with Grok-style Bots &amp; Continuous Memory, connect Google Gemini, Antigravity, Claude, OpenAI &amp; Grok with live usage %, offload Grok Bot tasks locally to save cloud tokens, and unlock multi-user Google Sign-In.
+        </p>
+
+        <div class="hero-actions">
+          <a id="heroPrimaryDownload" href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.2.0/Meridian-Setup-1.2.0.exe" class="pill-btn primary lg">
+            <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="heroPrimaryLabel">Download for Windows (.exe)</span>
+          </a>
+          <a href="#downloads" class="pill-btn tonal lg">All Platforms &amp; Scripts</a>
+          <a href="#examples" class="pill-btn ghost lg">Explore Interactive Examples ↓</a>
+        </div>
+
+        <div class="hero-meta">
+          <span>Zero telemetry</span>
+          <span>·</span>
+          <span>100% local-first data</span>
+          <span>·</span>
+          <span>Built-in auto-updater</span>
+          <span>·</span>
+          <span>Phone-only Tailscale guard</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Live Feature Showcase (Right on the Home Screen) -->
+    <section id="examples" class="showcase-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Interactive Home-Screen Examples</span>
+          <h2>See every Meridian workflow in action</h2>
+          <p>Click any capability below to explore realistic live previews straight from Meridian’s Google Material 3 dark interface.</p>
+        </div>
+
+        <!-- Feature Tabs -->
+        <div class="demo-tabs" role="tablist" aria-label="Feature examples">
+          <button class="demo-tab active" data-demo="harness" role="tab" aria-selected="true">
+            <span class="tab-dot" style="background:#a8c7fa"></span>
+            Pi Coding Harness
+          </button>
+          <button class="demo-tab" data-demo="aihub" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#81c995"></span>
+            AI Hub &amp; Usage %
+          </button>
+          <button class="demo-tab" data-demo="bots" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#c58af9"></span>
+            Bots &amp; Routines
+          </button>
+          <button class="demo-tab" data-demo="memory" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#78d9ec"></span>
+            Continuous Memory
+          </button>
+          <button class="demo-tab" data-demo="grok" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#fdd663"></span>
+            Grok Bot Bridge
+          </button>
+          <button class="demo-tab" data-demo="mesh" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#f28b82"></span>
+            Mesh &amp; Phone
+          </button>
+          <button class="demo-tab" data-demo="auth" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#4285f4"></span>
+            Google Sign-In
+          </button>
+        </div>
+
+        <!-- Interactive Meridian App Frame -->
+        <div class="app-mockup">
+          <div class="mockup-sidebar">
+            <div class="mockup-brand">
+              <img src="./icon.png" alt="" class="mockup-brand-img" />
+              <div>
+                <div class="mockup-brand-name">Meridian</div>
+                <div class="mockup-brand-sub">LOCAL</div>
+              </div>
+            </div>
+            <div class="mockup-runtime-card">
+              <div class="row-between">
+                <span class="row-gap"><span class="status-dot online"></span><strong>llama-server</strong></span>
+                <span class="mini-badge online">Online</span>
+              </div>
+              <div class="muted-xs">CUDA · RTX 4080 SUPER · 32K ctx</div>
+            </div>
+            <div class="mockup-section-lbl">Bots</div>
+            <div class="mockup-bot-list">
+              <div class="m-bot"><span class="m-av" style="background:#a8c7fa26;color:#a8c7fa">C</span><span>Chief of Staff</span></div>
+              <div class="m-bot"><span class="m-av" style="background:#c58af926;color:#c58af9">C</span><span>Code Reviewer</span></div>
+              <div class="m-bot"><span class="m-av" style="background:#81c99526;color:#81c995">S</span><span>System Monitor</span><span class="unread-dot"></span></div>
+              <div class="m-bot"><span class="m-av" style="background:#fdd66326;color:#fdd663">R</span><span>Research Assistant</span></div>
+            </div>
+            <div class="mockup-nav-footer">
+              <div class="m-nav-row" data-jump="aihub"><span>✦ AI Hub &amp; Usage</span><span class="mini-badge online" id="mockSidebarUsageBadge">5 · 22%</span></div>
+              <div class="m-nav-row" data-jump="mesh"><span>◈ Mesh</span><span class="mini-badge online">2</span></div>
+              <div class="m-nav-row" data-jump="grok"><span>⇄ Grok Bridge</span><span class="mini-badge online">47</span></div>
+              <div class="m-nav-row" data-jump="memory"><span>◎ Memory</span><span class="mini-badge">14</span></div>
+              <div class="m-user-card" data-jump="auth">
+                <span class="m-av solid">A</span>
+                <div class="m-user-meta">
+                  <span>Alec Mendoza</span>
+                  <small>Google Sign-In on</small>
+                </div>
+                <span class="mini-badge online">Admin</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mockup-main">
+            <div class="mockup-topbar">
+              <div class="row-gap">
+                <span class="m-pill"><span class="status-dot online"></span><span id="mockModelName">Muse-Glimmer 1.5 30B (Uncensored)</span><span class="pill-tag" id="mockModelTag">CUDA</span></span>
+                <span class="m-pill subtle"><span class="status-dot online"></span>Pi ready</span>
+              </div>
+              <div class="row-gap">
+                <span class="m-pill usage-pill" id="mockTopbarUsage" data-jump="aihub"><span class="status-dot online"></span><span>Gemini · 22.4%</span></span>
+              </div>
+            </div>
+
+            <!-- Dynamic Demo Stage -->
+            <div id="demoStage" class="mockup-stage"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Feature Grid -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Built for Speed, Privacy &amp; Control</span>
+          <h2>Everything included out of the box</h2>
+          <p>Zero cloud lock-in, zero external UI frameworks, and seamless bridging between your local GPU and frontier cloud models.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#a8c7fa;background:rgba(168,199,250,.12)">⚡</div>
+            <h3>Local GPU + Pi Coding Harness</h3>
+            <p>Drives local <code>llama-server</code> (NVIDIA CUDA or Apple Silicon Metal) and Ollama through Pi’s full tool harness (<code>read</code>, <code>bash</code>, <code>edit</code>, <code>write</code>) with live streaming thoughts, mid-turn steering, and follow-up queues.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">📊</div>
+            <h3>AI Hub &amp; Live Usage %</h3>
+            <p>Connect Google Gemini (4 Carbon, 4 Neon, Helium), Google Antigravity remote sandboxes, Claude, OpenAI, xAI Grok, OpenRouter, DeepSeek &amp; Groq — with real-time progress bars showing exact <code>%</code> of budgets, live credit APIs, and rate-limit windows.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#c58af9;background:rgba(197,138,249,.12)">🤖</div>
+            <h3>Autonomous Bots &amp; Routines</h3>
+            <p>Create specialized teammates with custom instructions, tool permissions, and persistent <code>memory.md</code>. Route tasks instantly with <code>@handle</code> autocomplete or schedule recurring background routines.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#78d9ec;background:rgba(120,217,236,.12)">🧠</div>
+            <h3>Continuous Memory</h3>
+            <p>Automatically extracts durable facts, preferences, and project context in the background using your local GPU (zero cloud token burn) and resumes Pi conversation sessions cleanly across restarts.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#fdd663;background:rgba(253,214,99,.12)">⇄</div>
+            <h3>Grok Bot Token-Saver Bridge</h3>
+            <p>Exposes a Streamable HTTP MCP server (<code>/mcp</code>), stdio MCP adapter, and <code>meridian-handoff</code> CLI so Grok Bots offload heavy coding, file analysis, and summarization to your local GPU and save cloud tokens.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#f28b82;background:rgba(242,139,130,.12)">🌐</div>
+            <h3>Meridian Mesh &amp; Phone Lock</h3>
+            <p>Pair Windows PCs and Apple Silicon Macs over Tailscale with 1-click pairing codes to dispatch tasks to remote GPUs and sync memory — while keeping UI access locked strictly to your phone on <code>tcp:443</code>.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#4285f4;background:rgba(66,133,244,.14)">🔐</div>
+            <h3>Google Sign-In &amp; Multi-User</h3>
+            <p>Protect both Desktop and Tailscale access with OAuth 2.0 + PKCE and an Admin email allowlist. Every allowed user shares your local GPU while keeping chats, bots, memory, and Grok tokens 100% isolated.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">🔄</div>
+            <h3>Setup Wizard &amp; Self-Updater</h3>
+            <p>First-run wizard detects your GPU, downloads the right CUDA or Metal <code>llama-server</code> binary, scans local <code>.gguf</code> models, installs CLI shims, and checks for one-click Meridian &amp; Pi updates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Everything Hub -->
+    <section id="downloads" class="downloads-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Download Center · v1.2.0</span>
+          <h2>Download everything in one click</h2>
+          <p>Native desktop installers for Windows &amp; Apple Silicon macOS, plus automated terminal scripts, MCP bridge tools, and pairing guides.</p>
+        </div>
+
+        <!-- Primary Platform Installers -->
+        <div class="dl-primary-grid">
+          <div class="dl-card featured" id="dlCardWin">
+            <div class="dl-card-top">
+              <div class="dl-platform-badge">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5L10.5 4.4V11.6H3V5.5ZM11.5 4.25L21 3V11.6H11.5V4.25ZM3 12.4H10.5V19.6L3 18.5V12.4ZM11.5 12.4H21V21L11.5 19.75V12.4Z"/></svg>
+                <div>
+                  <h3>Meridian for Windows</h3>
+                  <span class="muted-xs">Windows 10 / 11 (x64) · NVIDIA RTX CUDA</span>
+                </div>
+              </div>
+              <span class="mini-badge online" id="winRecBadge">v1.2.0</span>
+            </div>
+            <p class="dl-desc">Full Electron desktop installer with system tray background mode, Start Menu &amp; Desktop shortcuts, First-Run CUDA Setup Wizard, and built-in self-updater.</p>
+            <div class="dl-actions">
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.2.0/Meridian-Setup-1.2.0.exe" class="pill-btn primary full-width">
+                Download Meridian-Setup-1.2.0.exe
+              </a>
+            </div>
+            <div class="dl-meta">NSIS Installer · Auto-downloads llama-server CUDA + Pi CLI on first launch</div>
+          </div>
+
+          <div class="dl-card" id="dlCardMac">
+            <div class="dl-card-top">
+              <div class="dl-platform-badge">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-1 2.97 1.07.08 2.16-.53 2.82-1.34z"/></svg>
+                <div>
+                  <h3>Meridian for Apple Silicon</h3>
+                  <span class="muted-xs">macOS 13+ (M1 / M2 / M3 / M4 · arm64 Metal)</span>
+                </div>
+              </div>
+              <span class="mini-badge online" id="macRecBadge">v1.2.0</span>
+            </div>
+            <p class="dl-desc">Native arm64 macOS app with Metal GPU acceleration, traffic-light seamless dark titlebar, menu bar tray, and 1-click unified-memory llama.cpp setup.</p>
+            <div class="dl-actions two-col">
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.2.0/Meridian-1.2.0-arm64.dmg" class="pill-btn primary">
+                Download .dmg
+              </a>
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.2.0/Meridian-1.2.0-arm64.zip" class="pill-btn tonal">
+                Download .zip
+              </a>
+            </div>
+            <div class="dl-meta">Universal Apple Silicon · If Gatekeeper warns on unsigned build: <code>xattr -cr /Applications/Meridian.app</code></div>
+          </div>
+        </div>
+
+        <!-- Scripts, CLI Tools & Guides -->
+        <div class="dl-secondary-grid">
+          <div class="dl-tool-card">
+            <div class="row-between">
+              <h4>Windows PowerShell Bootstrapper</h4>
+              <a href="./downloads/install.ps1" download class="text-link">Download install.ps1 ↓</a>
+            </div>
+            <p class="muted-sm">Automatically installs Node.js prerequisites, Pi coding agent, CUDA llama-server, Desktop shortcut, and <code>meridian-handoff</code> CLI.</p>
+            <div class="cmd-box">
+              <code id="cmdWinScript">irm https://homebrewslop.github.io/meridian-web/downloads/install.ps1 -OutFile install.ps1; .\install.ps1</code>
+              <button class="copy-btn" data-copy="cmdWinScript">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-tool-card">
+            <div class="row-between">
+              <h4>macOS Apple Silicon Installer Script</h4>
+              <a href="./downloads/install-macos.sh" download class="text-link">Download install-macos.sh ↓</a>
+            </div>
+            <p class="muted-sm">Installs Homebrew Node.js, Pi CLI, Apple Silicon Metal <code>llama-server</code>, and <code>meridian-handoff</code> on PATH.</p>
+            <div class="cmd-box">
+              <code id="cmdMacScript">curl -fsSL https://homebrewslop.github.io/meridian-web/downloads/install-macos.sh -o install-macos.sh &amp;&amp; chmod +x install-macos.sh &amp;&amp; ./install-macos.sh</code>
+              <button class="copy-btn" data-copy="cmdMacScript">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-tool-card">
+            <div class="row-between">
+              <h4>Grok Bot MCP &amp; Handoff CLI</h4>
+              <div class="row-gap">
+                <a href="./downloads/meridian-mcp.mjs" download class="text-link">meridian-mcp.mjs ↓</a>
+                <a href="./downloads/handoff-cli.mjs" download class="text-link">handoff-cli.mjs ↓</a>
+              </div>
+            </div>
+            <p class="muted-sm">Standalone MCP stdio bridge &amp; CLI for connecting Grok Bots or any MCP client to Meridian’s local GPU + usage tracker.</p>
+            <div class="cmd-box">
+              <code id="cmdMcpUrl">http://127.0.0.1:3080/mcp</code>
+              <button class="copy-btn" data-copy="cmdMcpUrl">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-tool-card">
+            <div class="row-between">
+              <h4>Mesh Pairing &amp; Tailscale Guide</h4>
+              <a href="./downloads/PAIRING_WALKTHROUGH.md" download class="text-link">PAIRING_WALKTHROUGH.md ↓</a>
+            </div>
+            <p class="muted-sm">Step-by-step walkthrough for linking Windows &amp; Apple Silicon Mac instances over Tailscale with zero open LAN ports.</p>
+            <div class="cmd-box">
+              <code id="cmdTailscale">tailscale serve --bg http://127.0.0.1:3082</code>
+              <button class="copy-btn" data-copy="cmdTailscale">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="release-all-bar">
+          <span>Looking for previous versions or checksums?</span>
+          <a href="https://github.com/HomeBrewSlop/meridian-web/releases" target="_blank" rel="noopener noreferrer" class="text-link">Browse all GitHub Releases ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Quick Start -->
+    <section id="quickstart" class="quickstart-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Up &amp; Running in 3 Minutes</span>
+          <h2>From download to local &amp; cloud mastery</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Install &amp; Run Setup Wizard</h3>
+            <p>Launch the Windows <code>.exe</code> or macOS <code>.dmg</code>. Meridian’s Setup Wizard automatically detects your GPU, fetches <code>llama-server</code> (CUDA or Metal) and Pi CLI, and finds your local <code>.gguf</code> models.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Connect AI Hub &amp; Google Sign-In</h3>
+            <p>Open <strong>AI Hub &amp; Usage</strong> to link Gemini, Antigravity, Claude, OpenAI, Grok, or OpenRouter with live usage <code>%</code> meters. Optionally enable Google Sign-In in <strong>Settings → Accounts</strong> for private multi-user access.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Bridge Phone, Mesh &amp; Grok Bots</h3>
+            <p>Connect Grok Bots to <code>http://127.0.0.1:3080/mcp</code> to offload heavy tasks to your local GPU, enable phone-only Tailscale access, and pair other PCs or Macs via Meridian Mesh.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="row-gap">
+        <img src="./icon.png" alt="Meridian" class="footer-logo" />
+        <span><strong>Meridian</strong> · v1.2.0 · Local-first AI Studio</span>
+      </div>
+      <div class="footer-links">
+        <a href="#examples">Examples</a>
+        <a href="#features">Features</a>
+        <a href="#downloads">Downloads</a>
+        <a href="https://github.com/HomeBrewSlop/meridian-web/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="site-toast hidden" aria-live="polite"></div>
+
+  <script src="./site.js"></script>
+</body>
+</html>
