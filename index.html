@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meridian — Local AI Studio, Autonomous Bots &amp; Live AI Usage Hub</title>
-  <meta name="description" content="Download Meridian for Windows (CUDA) and Apple Silicon macOS (Metal). Run local models with the Pi coding harness, autonomous Bots, Continuous Memory, Gemini & Antigravity AI Hub with live usage %, Grok Bot token-saver bridge, Mesh, and Google Sign-In." />
+  <meta name="description" content="Download Meridian for Windows (CUDA) and Apple Silicon macOS (Metal). Self-contained native AI agent engine with hardware-aware Model Chooser, native Web Search & Scraper, Auto-Skills, clickable questions, embedded Web Portals, AI Hub live usage %, Auto Context Handoff, Hard Stop, Bots, Mesh, and Google Sign-In." />
   <link rel="icon" type="image/png" href="./icon.png" />
   <link rel="apple-touch-icon" href="./icon.png" />
   <link rel="stylesheet" href="./styles.css" />
@@ -44,7 +44,7 @@
           <span class="hero-gradient">Every model, bot &amp; device in one place.</span>
         </h1>
         <p class="hero-sub">
-          Run local GGUF models on your GPU with the Pi coding harness, automate work with Grok-style Bots &amp; Continuous Memory, connect Google Gemini, Antigravity, Claude, OpenAI &amp; Grok with live usage %, offload Grok Bot tasks locally to save cloud tokens, and unlock multi-user Google Sign-In.
+          Run local GGUF models on your GPU with Meridian’s self-contained Native Agent Engine, pick and download fast large-context models matched to your hardware, search &amp; scrape the live web, auto-learn reusable Skills, sign in to Gemini, Claude, ChatGPT &amp; Grok Web Portals or APIs with live usage %, and automate work with Bots, Continuous Memory &amp; Google Sign-In.
         </p>
 
         <div class="hero-actions">
@@ -81,10 +81,18 @@
         <div class="demo-tabs" role="tablist" aria-label="Feature examples">
           <button class="demo-tab active" data-demo="harness" role="tab" aria-selected="true">
             <span class="tab-dot" style="background:#a8c7fa"></span>
-            Pi Coding Harness
+            Native Engine &amp; Web Tools
+          </button>
+          <button class="demo-tab" data-demo="models" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#81c995"></span>
+            Model Chooser
+          </button>
+          <button class="demo-tab" data-demo="portals" role="tab" aria-selected="false">
+            <span class="tab-dot" style="background:#d7aefb"></span>
+            Web Portals &amp; Skills
           </button>
           <button class="demo-tab" data-demo="aihub" role="tab" aria-selected="false">
-            <span class="tab-dot" style="background:#81c995"></span>
+            <span class="tab-dot" style="background:#4285f4"></span>
             AI Hub &amp; Usage %
           </button>
           <button class="demo-tab" data-demo="bots" role="tab" aria-selected="false">
@@ -93,7 +101,7 @@
           </button>
           <button class="demo-tab" data-demo="memory" role="tab" aria-selected="false">
             <span class="tab-dot" style="background:#78d9ec"></span>
-            Continuous Memory
+            Memory &amp; Auto-Handoff
           </button>
           <button class="demo-tab" data-demo="grok" role="tab" aria-selected="false">
             <span class="tab-dot" style="background:#fdd663"></span>
@@ -104,7 +112,7 @@
             Mesh &amp; Phone
           </button>
           <button class="demo-tab" data-demo="auth" role="tab" aria-selected="false">
-            <span class="tab-dot" style="background:#4285f4"></span>
+            <span class="tab-dot" style="background:#34a853"></span>
             Google Sign-In
           </button>
         </div>
@@ -134,14 +142,16 @@
               <div class="m-bot"><span class="m-av" style="background:#fdd66326;color:#fdd663">R</span><span>Research Assistant</span></div>
             </div>
             <div class="mockup-nav-footer">
+              <div class="m-nav-row" data-jump="portals"><span>🌐 Web Portals</span><span class="mini-badge online">Login</span></div>
+              <div class="m-nav-row" data-jump="portals"><span>⚡ Skills</span><span class="mini-badge">6</span></div>
+              <div class="m-nav-row" data-jump="models"><span>↓ Model Chooser</span><span class="mini-badge online">16GB</span></div>
               <div class="m-nav-row" data-jump="aihub"><span>✦ AI Hub &amp; Usage</span><span class="mini-badge online" id="mockSidebarUsageBadge">5 · 22%</span></div>
               <div class="m-nav-row" data-jump="mesh"><span>◈ Mesh</span><span class="mini-badge online">2</span></div>
               <div class="m-nav-row" data-jump="grok"><span>⇄ Grok Bridge</span><span class="mini-badge online">47</span></div>
-              <div class="m-nav-row" data-jump="memory"><span>◎ Memory</span><span class="mini-badge">14</span></div>
               <div class="m-user-card" data-jump="auth">
-                <span class="m-av solid">A</span>
+                <span class="m-av solid">M</span>
                 <div class="m-user-meta">
-                  <span>Alec Mendoza</span>
+                  <span>Local Owner</span>
                   <small>Google Sign-In on</small>
                 </div>
                 <span class="mini-badge online">Admin</span>
@@ -153,7 +163,7 @@
             <div class="mockup-topbar">
               <div class="row-gap">
                 <span class="m-pill"><span class="status-dot online"></span><span id="mockModelName">Muse-Glimmer 1.5 30B (Uncensored)</span><span class="pill-tag" id="mockModelTag">CUDA</span></span>
-                <span class="m-pill subtle"><span class="status-dot online"></span>Pi ready</span>
+                <span class="m-pill subtle"><span class="status-dot online"></span>Engine ready</span>
               </div>
               <div class="row-gap">
                 <span class="m-pill usage-pill" id="mockTopbarUsage" data-jump="aihub"><span class="status-dot online"></span><span>Gemini · 22.4%</span></span>
@@ -179,50 +189,50 @@
         <div class="bento-grid">
           <article class="bento-card">
             <div class="bento-icon" style="color:#a8c7fa;background:rgba(168,199,250,.12)">⚡</div>
-            <h3>Local GPU + Pi Coding Harness</h3>
-            <p>Drives local <code>llama-server</code> (NVIDIA CUDA or Apple Silicon Metal) and Ollama through Pi’s full tool harness (<code>read</code>, <code>bash</code>, <code>edit</code>, <code>write</code>) with live streaming thoughts, mid-turn steering, and follow-up queues.</p>
+            <h3>Native Meridian Agent Engine</h3>
+            <p>100% self-contained in-process engine (zero external CLI required) driving local <code>llama-server</code> (CUDA/Metal), Ollama, and cloud APIs concurrently with 10 native tools, clickable <code>ask_user</code> cards, <strong>Interrupt / Queue next</strong>, and an always-visible <strong>Hard Stop</strong> that keeps your GPU model warm.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">📊</div>
+            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">↓</div>
+            <h3>Hardware-Aware Model Chooser</h3>
+            <p>Auto-detects your GPU, VRAM, RAM &amp; free disk and recommends fast, large-context GGUF models (64K–128K ctx) tailored to your rig—including a filterable <strong>Uncensored</strong> category, live Hugging Face search, and resumable downloads.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#78d9ec;background:rgba(120,217,236,.12)">🔎</div>
+            <h3>Native Web Search &amp; Scraper</h3>
+            <p>Gives every model and bot built-in zero-key <code>web_search</code> and SSRF-protected <code>web_scrape</code> readability Markdown extraction out of the box—plus optional Brave Search, Tavily, or SearXNG upgrades.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#d7aefb;background:rgba(197,138,249,.14)">🌐</div>
+            <h3>Web Portals &amp; Auto-Skills</h3>
+            <p>Sign in once to <strong>Gemini, Claude, ChatGPT, Grok &amp; Perplexity</strong> subscription portals right inside Meridian with 1-click context copy, while <strong>Auto-Skills</strong> automatically distills reusable workflows from your chats.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#4285f4;background:rgba(66,133,244,.14)">📊</div>
             <h3>AI Hub &amp; Live Usage %</h3>
-            <p>Connect Google Gemini (4 Carbon, 4 Neon, Helium), Google Antigravity remote sandboxes, Claude, OpenAI, xAI Grok, OpenRouter, DeepSeek &amp; Groq — with real-time progress bars showing exact <code>%</code> of budgets, live credit APIs, and rate-limit windows.</p>
+            <p>Switch models with 1-click brand-icon cards in the collapsible sidebar—tracking live credit APIs, Anthropic rate windows, and per-turn Gemini, Antigravity, OpenAI, Grok, OpenRouter, DeepSeek &amp; Groq budgets.</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" style="color:#c58af9;background:rgba(197,138,249,.12)">🤖</div>
-            <h3>Autonomous Bots &amp; Routines</h3>
-            <p>Create specialized teammates with custom instructions, tool permissions, and persistent <code>memory.md</code>. Route tasks instantly with <code>@handle</code> autocomplete or schedule recurring background routines.</p>
-          </article>
-
-          <article class="bento-card">
-            <div class="bento-icon" style="color:#78d9ec;background:rgba(120,217,236,.12)">🧠</div>
-            <h3>Continuous Memory</h3>
-            <p>Automatically extracts durable facts, preferences, and project context in the background using your local GPU (zero cloud token burn) and resumes Pi conversation sessions cleanly across restarts.</p>
+            <h3>Autonomous Bots &amp; Auto-Handoff</h3>
+            <p>Create specialized <code>@handle</code> teammates with custom tool permissions, persistent <code>memory.md</code>, and scheduled routines—plus <strong>zero-input Automatic Context Handoff</strong> before any model hits its context limit.</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" style="color:#fdd663;background:rgba(253,214,99,.12)">⇄</div>
-            <h3>Grok Bot Token-Saver Bridge</h3>
-            <p>Exposes a Streamable HTTP MCP server (<code>/mcp</code>), stdio MCP adapter, and <code>meridian-handoff</code> CLI so Grok Bots offload heavy coding, file analysis, and summarization to your local GPU and save cloud tokens.</p>
+            <h3>Grok Bot Bridge &amp; Mesh</h3>
+            <p>Exposes Streamable HTTP &amp; stdio MCP servers (<code>/mcp</code>) so Grok Bots offload heavy work to your local GPU, and pairs Windows PCs &amp; Apple Silicon Macs over Tailscale with phone-only <code>tcp:443</code> locks.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#f28b82;background:rgba(242,139,130,.12)">🌐</div>
-            <h3>Meridian Mesh &amp; Phone Lock</h3>
-            <p>Pair Windows PCs and Apple Silicon Macs over Tailscale with 1-click pairing codes to dispatch tasks to remote GPUs and sync memory — while keeping UI access locked strictly to your phone on <code>tcp:443</code>.</p>
-          </article>
-
-          <article class="bento-card">
-            <div class="bento-icon" style="color:#4285f4;background:rgba(66,133,244,.14)">🔐</div>
-            <h3>Google Sign-In &amp; Multi-User</h3>
-            <p>Protect both Desktop and Tailscale access with OAuth 2.0 + PKCE and an Admin email allowlist. Every allowed user shares your local GPU while keeping chats, bots, memory, and Grok tokens 100% isolated.</p>
-          </article>
-
-          <article class="bento-card">
-            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">🔄</div>
-            <h3>Setup Wizard &amp; Self-Updater</h3>
-            <p>First-run wizard detects your GPU, downloads the right CUDA or Metal <code>llama-server</code> binary, scans local <code>.gguf</code> models, installs CLI shims, and checks for one-click Meridian &amp; Pi updates.</p>
+            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">🔐</div>
+            <h3>Google Sign-In, Logs &amp; Updater</h3>
+            <p>Multi-user OAuth 2.0 + PKCE with isolated per-user chats/skills/memory, daily rotating redacted System Logs &amp; Diagnostics bundles, First-Run Setup Wizard, and built-in self-updater.</p>
           </article>
         </div>
       </div>
@@ -256,7 +266,7 @@
                 Download Meridian-Setup-1.2.1.exe
               </a>
             </div>
-            <div class="dl-meta">NSIS Installer · Auto-downloads llama-server CUDA + Pi CLI on first launch</div>
+            <div class="dl-meta">NSIS Installer · Auto-downloads llama-server CUDA on first launch · Built-in Native Engine</div>
           </div>
 
           <div class="dl-card" id="dlCardMac">
@@ -355,8 +365,8 @@
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Install &amp; Run Setup Wizard</h3>
-            <p>Launch the Windows <code>.exe</code> or macOS <code>.dmg</code>. Meridian’s Setup Wizard automatically detects your GPU, fetches <code>llama-server</code> (CUDA or Metal) and Pi CLI, and finds your local <code>.gguf</code> models.</p>
+            <h3>Install &amp; Pick a Local Model</h3>
+            <p>Launch the Windows <code>.exe</code> or macOS <code>.dmg</code>. Meridian detects your GPU/VRAM, sets up <code>llama-server</code> (CUDA or Metal), and opens the <strong>Model Chooser</strong> to download fast 128K-context GGUF models.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>

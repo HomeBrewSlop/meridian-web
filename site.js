@@ -53,37 +53,92 @@ function sev(pct) {
 
 const DEMOS = {
   harness: {
-    model: 'Muse-Glimmer 1.5 30B (Uncensored)',
+    model: 'Muse-Glimmer 1.5 30B · Native Engine',
     tag: 'CUDA',
     render() {
       return `
-        <div class="chat-bubble-user">Audit <code>server.mjs</code> for auth edge cases and run our multi-user isolation tests.</div>
+        <div class="chat-bubble-user">Check the latest llama.cpp release notes on the web and verify our local workspace config.</div>
         <div class="chat-assistant-block">
-          <div class="chat-av">π</div>
+          <div class="chat-av">M</div>
           <div class="chat-body">
-            <div class="thought-box">
-              <div class="thought-head" onclick="this.nextElementSibling.classList.toggle('hidden')">
-                <span>💡 Thought process (click to expand)</span>
-                <span class="mini-badge">3.2s · local GPU</span>
+            <div class="row-gap"><span class="mini-badge accent">Skill: Release Auditor</span><span class="mini-badge online">Meridian Native Engine</span></div>
+            <div class="tool-card">
+              <div class="tool-head" onclick="this.nextElementSibling.classList.toggle('hidden')">
+                <span><code>web_search</code> "llama.cpp github releases"</span>
+                <span class="mini-badge online">Done · 0.4s</span>
               </div>
-              <div class="thought-content hidden">1. Inspect cookie auth gate and Grok MCP token matching in server.mjs.
-2. Verify member sessions cannot access /api/config or /api/mesh.
-3. Run scratch/test_auth_isolation.mjs and summarize findings.</div>
+              <div class="tool-output">1. Releases · ggml-org/llama.cpp · GitHub
+   https://github.com/ggml-org/llama.cpp/releases</div>
             </div>
             <div class="tool-card">
               <div class="tool-head" onclick="this.nextElementSibling.classList.toggle('hidden')">
-                <span><code>bash</code> node test_auth_isolation.mjs</span>
-                <span class="mini-badge online">Done · 0.9s</span>
+                <span><code>ask_user</code> Interactive clickable clarification</span>
+                <span class="mini-badge online">Answered</span>
               </div>
-              <div class="tool-output">ALL_MULTI_USER_ISOLATION_TESTS_PASSED
-- 401 unauthenticated gate: OK
-- 403 member admin-route block: OK
-- Owner-only loopback /mcp + Member grk_ token isolation: OK</div>
+              <div class="tool-output">Q1: Update local llama-server binary now?
+→ (Recommended) Yes, back up current binary and update</div>
             </div>
             <div>
-              <strong>Audit passed cleanly.</strong> All multi-user boundaries, personal Grok tokens, and instant allowlist session revocations verified locally on your RTX 4080 SUPER — <strong>0 cloud tokens spent</strong>.
+              <strong>Done.</strong> Native tools (<code>read</code>, <code>edit</code>, <code>bash</code>, <code>web_search</code>, <code>web_scrape</code>, <code>ask_user</code>, <code>save_skill</code>) run directly in-process with instant <strong>Hard Stop</strong> (<code>Esc×2</code>) and <strong>Interrupt / Queue next</strong> controls.
             </div>
           </div>
+        </div>
+      `;
+    },
+  },
+
+  models: {
+    model: 'Model Chooser & Downloader',
+    tag: '16GB GPU',
+    render() {
+      return `
+        <div class="demo-card" style="border-color:rgba(129,201,149,.35)">
+          <div class="row-between">
+            <span><strong>Detected Rig:</strong> RTX 4080 SUPER · 16 GB VRAM · 32 GB RAM · 495 GB free</span>
+            <span class="mini-badge online">High-End (16GB)</span>
+          </div>
+          <p>Sweet spot for fast replies &amp; large context: <strong>8B–14B dense or 30B-A3B MoE · 64K–128K ctx</strong></p>
+        </div>
+        <div class="demo-grid-2">
+          <div class="demo-card" style="border-color:rgba(129,201,149,.4)">
+            <div class="row-between"><h4>Qwen3 8B (Ultra-Fast 128K)</h4><span class="mini-badge online">Top Pick</span></div>
+            <p>~111 tok/s · 128K ctx · 5.0 GB · Q4_K_M · 100% GPU offloaded.</p>
+          </div>
+          <div class="demo-card">
+            <div class="row-between"><h4>Qwen3 8B Abliterated</h4><span class="mini-badge accent">Uncensored</span></div>
+            <p>~111 tok/s · 128K ctx · 5.0 GB · Q4_K_M · Filterable uncensored catalog.</p>
+          </div>
+          <div class="demo-card">
+            <div class="row-between"><h4>Gemma 3 12B Instruct</h4><span class="mini-badge online">Perfect Fit</span></div>
+            <p>~75 tok/s · 128K ctx · 7.3 GB · Ultra-lean sliding-window KV cache.</p>
+          </div>
+          <div class="demo-card">
+            <div class="row-between"><h4>Hugging Face Search / URL</h4><span class="mini-badge">Resumable</span></div>
+            <p>Search any GGUF repo, inspect quantizations with live VRAM fit badges, and 1-click Load &amp; Switch.</p>
+          </div>
+        </div>
+      `;
+    },
+  },
+
+  portals: {
+    model: 'Web Portals & Auto-Skills',
+    tag: 'SUBSCRIPTIONS',
+    render() {
+      return `
+        <div class="demo-grid-2">
+          <div class="demo-card" style="border-color:rgba(168,199,250,.35)">
+            <div class="row-between"><h4>Embedded Web Portals</h4><span class="mini-badge online">Persistent Login</span></div>
+            <p>Sign in once to <strong>Gemini</strong>, <strong>Claude</strong>, <strong>ChatGPT</strong>, <strong>Grok</strong>, and <strong>Perplexity</strong> using your existing subscriptions—with 1-click <strong>Copy Chat Context</strong> and dedicated <strong>Pop Out</strong> windows.</p>
+          </div>
+          <div class="demo-card" style="border-color:rgba(197,138,249,.35)">
+            <div class="row-between"><h4>Automatic Skills</h4><span class="mini-badge accent">Auto-learned</span></div>
+            <p>Meridian automatically distills reusable multi-step workflows from completed chats into <code>.data/skills/</code> and auto-injects matching skills into future prompts.</p>
+          </div>
+        </div>
+        <div class="demo-card">
+          <div class="row-between"><span><strong>Active Saved Skills:</strong> Release Checklist · GPU Diagnostics · Security Audit</span><span class="mini-badge online">Auto-Match On</span></div>
+          <p>View, edit Markdown instructions, toggle enable/disable, or delete any skill from the sidebar Skills manager.</p>
         </div>
       `;
     },
@@ -164,16 +219,16 @@ const DEMOS = {
   },
 
   memory: {
-    model: 'Continuous Memory Engine',
-    tag: 'LOCAL',
+    model: 'Continuous Memory & Auto-Handoff',
+    tag: 'AUTO 80%',
     render() {
       return `
         <div class="demo-card" style="border-color:rgba(129,201,149,.35)">
           <div class="row-between">
-            <span><strong>Auto-learn from conversations</strong> · Runs on local GPU (0 cloud tokens)</span>
-            <span class="mini-badge online">Active</span>
+            <span><strong>Zero-Input Automatic Context Handoff</strong> · Monitors active model window</span>
+            <span class="mini-badge online">Auto 80%</span>
           </div>
-          <p>Automatically extracts durable user preferences &amp; project context after every turn and resumes Pi session logs seamlessly across app restarts.</p>
+          <p>Automatically detects each model’s context limit (32K–1M tokens) and hands off to a fresh <code>(Part N)</code> context with a lossless brief before overflow—no user input needed.</p>
         </div>
         <div class="demo-grid-2">
           <div class="demo-card">
@@ -185,7 +240,7 @@ const DEMOS = {
           <div class="demo-card">
             <h4>Per-Bot Role Memory (<code>memory.md</code>)</h4>
             <p><strong>@reviewer:</strong> Default to read-only audits; cite exact file paths &amp; lines.</p>
-            <p><strong>@chief:</strong> Track active project milestones inside <code>C:\Users\alecs\Projects</code>.</p>
+            <p><strong>@chief:</strong> Track active project milestones inside <code>C:\\Projects\\workspace</code>.</p>
           </div>
         </div>
       `;
@@ -212,7 +267,7 @@ meridian-handoff --bot reviewer "Audit auth.mjs and summarize any token edge cas
             <span><strong>Recent Handoff:</strong> Summarize 14-file diff &amp; run syntax checks</span>
             <span class="mini-badge online">Done · ~6,400 tok saved</span>
           </div>
-          <p>Grok Bot sent a 2-line prompt, Meridian ran Pi locally across all 14 files, and returned a 4-bullet summary — cutting cloud token usage by 94%.</p>
+          <p>Grok Bot sent a 2-line prompt, Meridian ran its native engine locally across all 14 files, and returned a 4-bullet summary — cutting cloud token usage by 94%.</p>
         </div>
       `;
     },
@@ -236,8 +291,8 @@ meridian-handoff --bot reviewer "Audit auth.mjs and summarize any token edge cas
         <pre class="demo-code">// Auto-generated Tailscale Policy — blocks RDP, SMB &amp; SSH, allows ONLY Meridian HTTPS
 {
   "grants": [
-    { "src": ["100.79.105.59", "100.83.52.45"], "dst": ["100.68.42.37"], "ip": ["tcp:443"] },
-    { "src": ["100.68.42.37", "100.91.18.12"], "dst": ["100.68.42.37", "100.91.18.12"], "ip": ["tcp:443"] }
+    { "src": ["100.64.0.10", "100.64.0.11"], "dst": ["100.64.0.20"], "ip": ["tcp:443"] },
+    { "src": ["100.64.0.20", "100.64.0.30"], "dst": ["100.64.0.20", "100.64.0.30"], "ip": ["tcp:443"] }
   ]
 }</pre>
       `;
