@@ -1,8 +1,8 @@
 // Meridian Download Website — OS Detection, Interactive Feature Demos & Copy Helpers
 
-const RELEASE_BASE = 'https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.3.0';
-const WIN_EXE = `${RELEASE_BASE}/Meridian-Setup-1.3.0.exe`;
-const MAC_DMG = `${RELEASE_BASE}/Meridian-1.3.0-arm64.dmg`;
+const RELEASE_BASE = 'https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.3.1';
+const WIN_EXE = `${RELEASE_BASE}/Meridian-Setup-1.3.1.exe`;
+const MAC_DMG = `${RELEASE_BASE}/Meridian-1.3.1-arm64.dmg`;
 
 const $ = (id) => document.getElementById(id);
 
@@ -29,11 +29,11 @@ function initPlatformDetect() {
     if (navBtn) navBtn.textContent = 'Download for Mac';
     $('dlCardWin')?.classList.remove('featured');
     $('dlCardMac')?.classList.add('featured');
-    if ($('macRecBadge')) $('macRecBadge').textContent = 'Recommended · v1.3.0';
+    if ($('macRecBadge')) $('macRecBadge').textContent = 'Recommended · v1.3.1';
   } else {
     if (heroBtn) heroBtn.href = WIN_EXE;
     if (heroLbl) heroLbl.textContent = 'Download for Windows (.exe)';
-    if ($('winRecBadge')) $('winRecBadge').textContent = 'Recommended · v1.3.0';
+    if ($('winRecBadge')) $('winRecBadge').textContent = 'Recommended · v1.3.1';
   }
 }
 
