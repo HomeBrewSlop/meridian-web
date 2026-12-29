@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Meridian Local AI Studio (Windows, macOS, iOS, and Android)." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css?v=1.4.0" />
+  <style>
+    .policy-wrap { max-width: 760px; margin: 96px auto 64px; padding: 0 20px; }
+    .policy-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; }
+    .policy-card h2 { font-size: 16px; margin-bottom: 8px; color: #f3f4f6; }
+    .policy-card p { font-size: 14px; line-height: 1.65; color: #c4c7c5; margin: 0; }
+  </style>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="./index.html" class="nav-brand">
+        <img src="./icon.png" alt="Meridian" class="nav-logo" />
+        <span class="nav-title">Meridian</span>
+        <span class="version-pill">Privacy Policy</span>
+      </a>
+      <div class="nav-cta">
+        <a href="./index.html" class="pill-btn tonal">← Back to Meridian</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="policy-wrap">
+    <div style="margin-bottom:24px">
+      <span class="version-pill">Version 2026-12-28-v1</span>
+      <h1 style="font-size:32px;margin:10px 0 6px">Meridian Privacy Policy</h1>
+      <p style="color:#9ca3af;font-size:14px">Effective Date: December 28, 2026 · Applies to Meridian Desktop (Windows &amp; macOS) and Meridian Mobile (iOS / iPhone Duo &amp; Android).</p>
+    </div>
+
+    <section class="policy-card">
+      <h2>1. Local-First by Design</h2>
+      <p>Meridian runs directly on your own computer. Your conversations, custom bots, skills, memories, and local AI models are stored locally on your machine rather than on a Meridian cloud server.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>2. Health, Fitness &amp; Biometric Data Vault</h2>
+      <p>When you connect fitness or sleep services (Strava, Runna, Suunto via Intervals.icu, or Eight Sleep), your tokens, workouts, sleep scores, HRV, resting heart rate, and step data are encrypted at rest using AES-256-GCM with a master key sealed by your operating system (Windows DPAPI / macOS Keychain). Health data is strictly restricted to the workspace owner, and Eight Sleep passwords are cleared immediately after token exchange.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>3. Local-Only AI Privacy Lock</h2>
+      <p>By default, Meridian’s Local-Only Health AI Privacy Lock keeps your personal health and sleep metrics strictly on your local GPU or Ollama model and prevents sending them to third-party cloud LLM providers unless you explicitly turn off that lock in Fitness Hub → Connections.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>4. Optional Third-Party Integrations</h2>
+      <p>If you choose to enable Google Sign-In, Tailscale remote access, cloud AI APIs, or fitness/sleep connectors, only the data required for those features is transmitted directly between your machine and the chosen provider under that provider’s own privacy policy.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>5. Zero Background Telemetry</h2>
+      <p>Meridian does not sell your personal information, serve ads, or send silent background usage telemetry. Diagnostic logs remain local unless you explicitly choose to export or share them.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>6. Wellness &amp; Coaching Disclaimer</h2>
+      <p>The built-in Fitness &amp; Health Coach (@coach) and Fitness Hub provide informational training, sleep, and recovery insights only. They are not medical advice and do not replace evaluation by a qualified healthcare professional.</p>
+    </section>
+
+    <section class="policy-card">
+      <h2>7. Your Control &amp; Data Deletion</h2>
+      <p>You may disconnect any integration or remove your local data vault at any time. In-app Privacy Policy acceptance is only requested once unless this policy version is updated.</p>
+    </section>
+  </main>
+</body>
+</html>
