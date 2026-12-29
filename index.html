@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meridian — Local AI Studio, Autonomous Bots &amp; Live AI Usage Hub</title>
-  <meta name="description" content="Download Meridian v1.4.0 for Windows (CUDA) and Apple Silicon macOS (Metal). Local-first AI Studio with encrypted Fitness & Health Hub (Strava, Suunto, Runna, Eight Sleep), built-in Fitness & Health Coach, Plugins Marketplace, Playwright Universal Browser Control, Local Image Studio, Hardware-Aware Model Chooser, Bots, and Automated Tailscale Remote Access." />
+  <meta name="description" content="Download Meridian v1.5.0 for Windows (CUDA) and Apple Silicon macOS (Metal). Local-first AI Studio with 100% offline Whisper STT &amp; Piper Neural TTS Voice Mode, Local Folder Knowledge Base (RAG), Live Canvas, encrypted Fitness &amp; Health Hub with Meal Photo Macro Log &amp; @coach, Command Palette, Plugins Marketplace, Universal Browser Control, and iPhone Duo / Android Mobile Companion." />
   <link rel="icon" type="image/png" href="./icon.png" />
   <link rel="apple-touch-icon" href="./icon.png" />
-  <link rel="stylesheet" href="./styles.css?v=1.4.0" />
+  <link rel="stylesheet" href="./styles.css?v=1.5.0" />
 </head>
 <body>
   <!-- Sticky Top Navigation -->
@@ -16,7 +16,7 @@
       <a href="#top" class="nav-brand">
         <img src="./icon.png" alt="Meridian" class="nav-logo" />
         <span class="nav-title">Meridian</span>
-        <span class="version-pill">v1.4.0</span>
+        <span class="version-pill">v1.5.0</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#examples">Live Examples</a>
@@ -25,7 +25,7 @@
         <a href="#quickstart">Quick Start</a>
       </nav>
       <div class="nav-cta">
-        <a id="navDownloadBtn" href="#downloads" class="pill-btn primary">Download v1.4.0</a>
+        <a id="navDownloadBtn" href="#downloads" class="pill-btn primary">Download v1.5.0</a>
       </div>
     </div>
   </header>
@@ -37,18 +37,18 @@
       <div class="container hero-content">
         <div class="eyebrow-pill">
           <span class="status-dot online"></span>
-          <span>Meridian v1.4.0 · Windows CUDA &amp; Apple Silicon Metal</span>
+          <span>Meridian v1.5.0 · Windows CUDA &amp; Apple Silicon Metal</span>
         </div>
         <h1 class="hero-title">
           Your local AI studio.<br />
           <span class="hero-gradient">Models, bots, browser, images &amp; health in one place.</span>
         </h1>
         <p class="hero-sub">
-          Run local GGUF, vision, and FLUX/SDXL image models on your GPU with Meridian’s self-contained Native Agent Engine. Browse &amp; automate any Chromium browser via Playwright CDP, track workouts &amp; recovery in an OS-encrypted Fitness &amp; Health Hub (Strava, Suunto, Runna &amp; Eight Sleep) with a protected built-in Fitness &amp; Health Coach, install native Plugins, and link your Mac or phone over Tailscale in one click.
+          Run local GGUF, vision, and FLUX/SDXL image models on your GPU with Meridian’s self-contained Native Agent Engine. Talk hands-free with <strong>100% local Whisper STT &amp; Piper Neural TTS</strong>, index local document folders into a private <strong>Knowledge Base</strong>, preview HTML/SVG apps in <strong>Live Canvas</strong>, track workouts, sleep &amp; meal photos in an OS-encrypted <strong>Fitness &amp; Health Hub</strong> with <code>@coach</code>, and link your Mac, iPhone Duo, or Android over Tailscale.
         </p>
 
         <div class="hero-actions">
-          <a id="heroPrimaryDownload" href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.4.0/Meridian-Setup-1.4.0.exe" class="pill-btn primary lg">
+          <a id="heroPrimaryDownload" href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.5.0/Meridian-Setup-1.5.0.exe" class="pill-btn primary lg">
             <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span id="heroPrimaryLabel">Download for Windows (.exe)</span>
           </a>
@@ -231,14 +231,26 @@
 
           <article class="bento-card">
             <div class="bento-icon" style="color:#34d399;background:rgba(52,211,153,.14)">♥</div>
-            <h3>Encrypted Fitness &amp; Health Hub + @coach</h3>
-            <p>Auto-syncs <strong>Strava (Suunto &amp; Runna)</strong>, <strong>Runna live plans</strong>, <strong>Suunto Wellness (resting HR, HRV, steps)</strong>, and <strong>Eight Sleep</strong> into one readiness dashboard with an AI plan generator—protected by an <strong>AES-256-GCM OS-keychain vault</strong> and a Local-Only AI Privacy Lock.</p>
+            <h3>Encrypted Fitness Hub, Meal Log &amp; @coach</h3>
+            <p>Auto-syncs <strong>Strava, Runna, Suunto Wellness &amp; Eight Sleep</strong> into one readiness dashboard with <strong>Snap-a-Photo Meal &amp; Macro Logging</strong>, Daily Morning Briefings, and an AI plan generator—protected by an <strong>AES-256-GCM OS-keychain vault</strong> and Local-Only AI Privacy Lock.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#a8c7fa;background:rgba(168,199,250,.14)">🎙️</div>
+            <h3>100% Local Voice (Whisper + Piper TTS)</h3>
+            <p>Press the mic to transcribe speech locally with bundled <code>whisper.cpp</code> (zero cloud upload) and listen to replies with natural offline <strong>Piper Neural TTS</strong>—plus instant <code>Ctrl+K</code> Command Palette, Chat Folders &amp; Pinned Messages.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" style="color:#c58af9;background:rgba(197,138,249,.14)">📚</div>
+            <h3>Local Knowledge Base (RAG) &amp; Live Canvas</h3>
+            <p>Index local PDF, DOCX, CSV, Markdown &amp; code folders so any bot can search your private files on-device, and open AI-generated HTML, SVG, or interactive dashboards side-by-side in <strong>Live Canvas</strong> with 1-click HTML/PDF export.</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" style="color:#60a5fa;background:rgba(96,165,250,.14)">🧩</div>
-            <h3>Plugins &amp; Universal Browser Control</h3>
-            <p>Browse 15 native Meridian-compatible plugins in the new <strong>Plugins Marketplace</strong>, and let bots control <strong>Brave, Chrome, Edge, Vivaldi, Opera, or Arc</strong> via Playwright CDP with cross-origin iframe snapshots, video playback probing, and vision screenshots.</p>
+            <h3>Plugins, Browser Control &amp; Mobile Duo</h3>
+            <p>Browse 15 native plugins in the <strong>Plugins Marketplace</strong>, control <strong>Brave/Chrome/Edge/Arc</strong> via Playwright CDP, use Meridian on <strong>iPhone Duo Foldables &amp; Android</strong>, and export portable AES-256-GCM <code>.meridian-backup</code> archives.</p>
           </article>
 
           <article class="bento-card">
@@ -260,7 +272,7 @@
     <section id="downloads" class="downloads-section">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Download Center · v1.4.0</span>
+          <span class="section-eyebrow">Download Center · v1.5.0</span>
           <h2>Download everything in one click</h2>
           <p>Self-contained native desktop installers for Windows &amp; Apple Silicon macOS — bundles local AI runtime, GPU image engine, and Tailscale.</p>
         </div>
@@ -276,15 +288,15 @@
                   <span class="muted-xs">Windows 10 / 11 (x64) · NVIDIA RTX CUDA + Vulkan</span>
                 </div>
               </div>
-              <span class="mini-badge online" id="winRecBadge">v1.4.0</span>
+              <span class="mini-badge online" id="winRecBadge">v1.5.0</span>
             </div>
             <p class="dl-desc">Full native Windows desktop installer with instant startup splash, system tray background mode, Start Menu &amp; Desktop shortcuts, Guided Setup, and built-in self-updater.</p>
             <div class="dl-actions">
-              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.4.0/Meridian-Setup-1.4.0.exe" class="pill-btn primary full-width">
-                Download Meridian-Setup-1.4.0.exe
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.5.0/Meridian-Setup-1.5.0.exe" class="pill-btn primary full-width">
+                Download Meridian-Setup-1.5.0.exe
               </a>
             </div>
-            <div class="dl-meta">Self-contained NSIS Installer · Bundles llama-server CUDA + stable-diffusion.cpp Vulkan + Tailscale</div>
+            <div class="dl-meta">Self-contained NSIS Installer · Bundles llama-server CUDA + stable-diffusion.cpp + Whisper STT + Piper TTS + Tailscale</div>
           </div>
 
           <div class="dl-card" id="dlCardMac">
@@ -296,18 +308,18 @@
                   <span class="muted-xs">macOS 13+ (M1 / M2 / M3 / M4 · arm64 Metal)</span>
                 </div>
               </div>
-              <span class="mini-badge online" id="macRecBadge">v1.4.0</span>
+              <span class="mini-badge online" id="macRecBadge">v1.5.0</span>
             </div>
             <p class="dl-desc">Native arm64 macOS app with Metal GPU acceleration, traffic-light seamless dark titlebar, menu bar tray, and 1-click Remote PC / Tailscale linking.</p>
             <div class="dl-actions two-col">
-              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.4.0/Meridian-1.4.0-arm64.dmg" class="pill-btn primary">
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.5.0/Meridian-1.5.0-arm64.dmg" class="pill-btn primary">
                 Download .dmg
               </a>
-              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.4.0/Meridian-1.4.0-arm64.zip" class="pill-btn tonal">
+              <a href="https://github.com/HomeBrewSlop/meridian-web/releases/download/v1.5.0/Meridian-1.5.0-arm64.zip" class="pill-btn tonal">
                 Download .zip
               </a>
             </div>
-            <div class="dl-meta">Self-contained Apple Silicon · Bundles llama-server Metal + stable-diffusion.cpp + Tailscale</div>
+            <div class="dl-meta">Self-contained Apple Silicon · Bundles llama-server Metal + stable-diffusion.cpp + Whisper STT + Piper TTS + Tailscale</div>
             <div class="cmd-box" style="margin-top:8px">
               <code id="cmdMacUnquarantine">xattr -cr /Applications/Meridian.app &amp;&amp; codesign --force --deep --sign - /Applications/Meridian.app</code>
               <button class="copy-btn" data-copy="cmdMacUnquarantine">Copy</button>
@@ -410,7 +422,7 @@
     <div class="container footer-inner">
       <div class="row-gap">
         <img src="./icon.png" alt="Meridian" class="footer-logo" />
-        <span><strong>Meridian</strong> · v1.4.0 · Local-first AI Studio</span>
+        <span><strong>Meridian</strong> · v1.5.0 · Local-first AI Studio</span>
       </div>
       <div class="footer-links">
         <a href="#examples">Examples</a>
@@ -424,6 +436,6 @@
 
   <div id="toast" class="site-toast hidden" aria-live="polite"></div>
 
-  <script src="./site.js?v=1.4.0"></script>
+  <script src="./site.js?v=1.5.0"></script>
 </body>
 </html>
