@@ -7,14 +7,14 @@
   <meta name="description" content="Download Meridian v1.5.0 for Windows (CUDA) and Apple Silicon macOS (Metal). Local-first AI Studio with 100% offline Whisper STT &amp; Piper Neural TTS Voice Mode, Local Folder Knowledge Base (RAG), Live Canvas, encrypted Fitness &amp; Health Hub with Meal Photo Macro Log &amp; @coach, Command Palette, Plugins Marketplace, Universal Browser Control, and iPhone Duo / Android Mobile Companion." />
   <link rel="icon" type="image/png" href="./icon.png" />
   <link rel="apple-touch-icon" href="./icon.png" />
-  <link rel="stylesheet" href="./styles.css?v=1.5.0" />
+  <link rel="stylesheet" href="./styles.css?v=1.5.1" />
 </head>
 <body>
   <!-- Sticky Top Navigation -->
   <header class="site-nav">
     <div class="nav-inner">
       <a href="#top" class="nav-brand">
-        <img src="./icon.png" alt="Meridian" class="nav-logo" />
+        <span class="m2-web-logo" aria-hidden="true">M</span>
         <span class="nav-title">Meridian</span>
         <span class="version-pill">v1.5.0</span>
       </a>
@@ -121,7 +121,7 @@
         <div class="app-mockup">
           <div class="mockup-sidebar">
             <div class="mockup-brand">
-              <img src="./icon.png" alt="" class="mockup-brand-img" />
+              <span class="m2-web-logo" aria-hidden="true">M</span>
               <div>
                 <div class="mockup-brand-name">Meridian</div>
                 <div class="mockup-brand-sub">LOCAL</div>
@@ -188,79 +188,79 @@
 
         <div class="bento-grid">
           <article class="bento-card">
-            <div class="bento-icon" style="color:#a8c7fa;background:rgba(168,199,250,.12)">⚡</div>
+            <div class="bento-icon">01</div>
             <h3>Native Meridian Agent Engine</h3>
             <p>100% self-contained in-process engine (zero external CLI required) driving local <code>llama-server</code> (CUDA/Metal), Ollama, and cloud APIs concurrently with 10 native tools, clickable <code>ask_user</code> cards, <strong>Interrupt / Queue next</strong>, and an always-visible <strong>Hard Stop</strong> that keeps your GPU model warm.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">↓</div>
+            <div class="bento-icon">02</div>
             <h3>Hardware-Aware Model Chooser</h3>
             <p>Auto-detects your GPU, VRAM, RAM &amp; free disk and recommends fast, large-context GGUF models (64K–128K ctx) tailored to your rig—including a filterable <strong>Uncensored</strong> category, live Hugging Face search, and resumable downloads.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#78d9ec;background:rgba(120,217,236,.12)">🔎</div>
+            <div class="bento-icon">03</div>
             <h3>Native Web Search &amp; Scraper</h3>
             <p>Gives every model and bot built-in zero-key <code>web_search</code> and SSRF-protected <code>web_scrape</code> readability Markdown extraction out of the box—plus optional Brave Search, Tavily, or SearXNG upgrades.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#d7aefb;background:rgba(197,138,249,.14)">🌐</div>
+            <div class="bento-icon">04</div>
             <h3>Web Portals &amp; Auto-Skills</h3>
             <p>Sign in once to <strong>Gemini, Claude, ChatGPT, Grok &amp; Perplexity</strong> subscription portals right inside Meridian with 1-click context copy, while <strong>Auto-Skills</strong> automatically distills reusable workflows from your chats.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#4285f4;background:rgba(66,133,244,.14)">📊</div>
+            <div class="bento-icon">05</div>
             <h3>AI Hub &amp; Live Usage %</h3>
             <p>Switch models with 1-click brand-icon cards in the collapsible sidebar—tracking live credit APIs, Anthropic rate windows, and per-turn Gemini, Antigravity, OpenAI, Grok, OpenRouter, DeepSeek &amp; Groq budgets.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#c58af9;background:rgba(197,138,249,.12)">🤖</div>
+            <div class="bento-icon">06</div>
             <h3>Autonomous Bots &amp; Auto-Handoff</h3>
             <p>Create specialized <code>@handle</code> teammates with custom tool permissions, persistent <code>memory.md</code>, and scheduled routines—plus <strong>zero-input Automatic Context Handoff</strong> before any model hits its context limit.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#fdd663;background:rgba(253,214,99,.12)">⇄</div>
+            <div class="bento-icon">07</div>
             <h3>Grok Bot Bridge &amp; Mesh</h3>
             <p>Exposes Streamable HTTP &amp; stdio MCP servers (<code>/mcp</code>) so Grok Bots offload heavy work to your local GPU, and pairs Windows PCs &amp; Apple Silicon Macs over Tailscale with phone-only <code>tcp:443</code> locks.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#34d399;background:rgba(52,211,153,.14)">♥</div>
+            <div class="bento-icon">08</div>
             <h3>Encrypted Fitness Hub, Meal Log &amp; @coach</h3>
             <p>Auto-syncs <strong>Strava, Runna, Suunto Wellness &amp; Eight Sleep</strong> into one readiness dashboard with <strong>Snap-a-Photo Meal &amp; Macro Logging</strong>, Daily Morning Briefings, and an AI plan generator—protected by an <strong>AES-256-GCM OS-keychain vault</strong> and Local-Only AI Privacy Lock.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#a8c7fa;background:rgba(168,199,250,.14)">🎙️</div>
+            <div class="bento-icon">09</div>
             <h3>100% Local Voice (Whisper + Piper TTS)</h3>
             <p>Press the mic to transcribe speech locally with bundled <code>whisper.cpp</code> (zero cloud upload) and listen to replies with natural offline <strong>Piper Neural TTS</strong>—plus instant <code>Ctrl+K</code> Command Palette, Chat Folders &amp; Pinned Messages.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#c58af9;background:rgba(197,138,249,.14)">📚</div>
+            <div class="bento-icon">10</div>
             <h3>Local Knowledge Base (RAG) &amp; Live Canvas</h3>
             <p>Index local PDF, DOCX, CSV, Markdown &amp; code folders so any bot can search your private files on-device, and open AI-generated HTML, SVG, or interactive dashboards side-by-side in <strong>Live Canvas</strong> with 1-click HTML/PDF export.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#60a5fa;background:rgba(96,165,250,.14)">🧩</div>
+            <div class="bento-icon">11</div>
             <h3>Plugins, Browser Control &amp; Mobile Duo</h3>
             <p>Browse 15 native plugins in the <strong>Plugins Marketplace</strong>, control <strong>Brave/Chrome/Edge/Arc</strong> via Playwright CDP, use Meridian on <strong>iPhone Duo Foldables &amp; Android</strong>, and export portable AES-256-GCM <code>.meridian-backup</code> archives.</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#f472b6;background:rgba(244,114,182,.14)">🎨</div>
+            <div class="bento-icon">12</div>
             <h3>Local Image Studio &amp; Vision Models</h3>
             <p>Generate images locally on your GPU with bundled <code>stable-diffusion.cpp</code> (FLUX, SDXL, <code>.safetensors</code>, <code>.ckpt</code>, <code>.gguf</code>) and inspect screenshots or photos with automatic <code>mmproj</code> vision support (Qwen3-VL &amp; Gemma 3).</p>
           </article>
 
           <article class="bento-card">
-            <div class="bento-icon" style="color:#81c995;background:rgba(129,201,149,.12)">🔐</div>
+            <div class="bento-icon">13</div>
             <h3>Fast Startup, Privacy Policy &amp; Guided Tailscale</h3>
             <p>Instant branded startup splash screen, simplified beginner-friendly Settings, versioned Privacy Policy, private Feature &amp; Bug Reports, and an optional 1-click automated <strong>Tailscale Remote Access</strong> walkthrough.</p>
           </article>
@@ -421,7 +421,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="row-gap">
-        <img src="./icon.png" alt="Meridian" class="footer-logo" />
+        <span class="m2-web-logo sm" aria-hidden="true">M</span>
         <span><strong>Meridian</strong> · v1.5.0 · Local-first AI Studio</span>
       </div>
       <div class="footer-links">

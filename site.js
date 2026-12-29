@@ -339,7 +339,57 @@ function renderDemo(key) {
   if (stage) {
     stage.innerHTML = demo.render();
     if (typeof demo.bind === 'function') demo.bind();
+    if (key === 'aihub') hydrateSiteNumbers(stage);
   }
+}
+
+// NumberFlow rolling odometer digits for live AI Hub demo
+function hydrateSiteNumbers(root) {
+  if (!root || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+  root.querySelectorAll('.pct-big').forEach((el) => {
+    const text = el.textContent.trim();
+    if (!/\d/.test(text)) return;
+    el.classList.add('nf-root');
+    el.textContent = '';
+    for (const ch of text) {
+      if (/\d/.test(ch)) {
+        const wrap = document.createElement('span');
+        wrap.className = 'nf-digit';
+        const track = document.createElement('span');
+        track.className = 'nf-track';
+        for (let i = 0; i <= 9; i++) {
+          const c = document.createElement('span');
+          c.className = 'nf-cell';
+          c.textContent = String(i);
+          track.appendChild(c);
+        }
+        const d = Number(ch);
+        track.style.transform = `translate3d(0, -${((d + 7) % 10) * 10}%, 0)`;
+        requestAnimationFrame(() => { track.style.transform = `translate3d(0, -${d * 10}%, 0)`; });
+        wrap.appendChild(track);
+        el.appendChild(wrap);
+      } else {
+        const lit = document.createElement('span');
+        lit.textContent = ch;
+        el.appendChild(lit);
+      }
+    }
+  });
+}
+
+// React-Bits SpotlightCard radial pointer glow
+if (!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+  let activeSpotCard = null;
+  document.addEventListener('pointermove', (e) => {
+    const card = e.target?.closest?.('.bento-card, .dl-card, .dl-tool-card, .step-card') || null;
+    if (activeSpotCard && activeSpotCard !== card) activeSpotCard.style.removeProperty('--spot-op');
+    activeSpotCard = card;
+    if (!card) return;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+    card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    card.style.setProperty('--spot-op', '1');
+  }, { passive: true });
 }
 
 document.querySelectorAll('.demo-tab').forEach((btn) => {
